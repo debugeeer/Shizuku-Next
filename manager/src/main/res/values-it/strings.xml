@@ -52,6 +52,10 @@
     <string name="diagnostics_available">disponibile</string>
     <string name="diagnostics_unavailable">non disponibile</string>
     <string name="diagnostics_closed">chiuso</string>
+    <string name="diagnostics_dhizuku">Dhizuku</string>
+    <string name="diagnostics_dhizuku_device_owner">attivo (Proprietario dispositivo)</string>
+    <string name="diagnostics_dhizuku_profile_owner">attivo (Proprietario profilo)</string>
+    <string name="diagnostics_dhizuku_no_owner">attivo, ma questa app non è il Proprietario del dispositivo</string>
     <!-- Adb -->
     <string name="dialog_adb_port">Porta</string>
     <string name="dialog_adb_invalid_port">La porta è un numero intero compreso tra 1 e 65535.</string>
@@ -722,8 +726,21 @@
     <string name="home_battery_warning">Shizuku potrebbe essere chiuso in background. Consentigli di ignorare le ottimizzazioni della batteria.</string>
     <string name="batch_selected_count">%1$d selezionati</string>
     <string name="app_management_action_select_all">Seleziona tutto</string>
+    <string name="app_management_action_api_scopes">Ambiti API</string>
+    <string name="app_management_action_select">Seleziona più app</string>
+    <string name="api_scopes_dialog_title">Ambiti API · %1$s</string>
+    <string name="api_scopes_badge">Ambiti: %1$d/%2$d</string>
+    <string name="api_scopes_note">Gli ambiti non selezionati sono bloccati per questa app. Anche la shell viene bloccata quando un ambito di strumenti è disattivato, a meno che Mantieni comandi shell sia attivo.</string>
+    <string name="api_scopes_keep_shell">Mantieni comandi shell</string>
+    <string name="api_scopes_keep_shell_summary">Consente a questa app di eseguire i comandi mentre Gestore pacchetti, Attività, AppOps o Impostazioni di sistema è disattivato.</string>
+    <string name="api_scope_shell">Shell, processi e servizi utente</string>
+    <string name="api_scope_package_manager">Gestore pacchetti (installa, disinstalla, sospendi)</string>
+    <string name="api_scope_activity_manager">Attività e gestore proceddi (arresto forzato, attività)</string>
+    <string name="api_scope_appops">AppOps e autorizzazioni di runtime</string>
+    <string name="api_scope_system_settings">Impostazioni di sistema e controllo alimentazione</string>
     <string name="app_management_action_grant">Concedi</string>
     <string name="app_management_action_revoke">Revoca</string>
+    <string name="apps_selection_menu">Azioni di selezione</string>
     <string name="app_management_batch_grant_title">Concedi autorizzazione</string>
     <string name="app_management_batch_revoke_title">Revoca autorizzazione</string>
     <string name="app_management_batch_message">Applicare a %1$d app selezionate?</string>
@@ -1684,6 +1701,15 @@
     <string name="network_mode_tile_set">Imposta modalità</string>
     <string name="network_mode_tile_cd">Modalità di rete: %1$s, %2$s</string>
     <!-- Dhizuku -->
+    <string name="tools_dhizuku">Dhizuku</string>
+    <string name="dhizuku_device_owner_label">Shizuku-Next (Dhizuku)</string>
+    <string name="dhizuku_device_owner_desc">Necessario perché Dhizuku condivida i privilegi di proprietario del dispositivo con le app consentite.</string>
+    <string name="dhizuku_device_owner_enabled">Proprietario dispositivo Dhizuku attivato</string>
+    <string name="dhizuku_device_owner_disabled">Proprietario dispositivo Dhizuku disattivato</string>
+    <string name="dhizuku_mode_switch">Condividi accesso proprietario dispositivo</string>
+    <string name="dhizuku_mode_on_summary">Le app autorizzate posso utilizzare l\'accesso Proprietario dispositivo tramite Dhizuku. Ogni app richiede le proprie autorizzazioni.</string>
+    <string name="dhizuku_mode_off_summary">Le app autorizzate non posso utilizzare l\'accesso Proprietario dispositivo. I controlli di Proprietario dispositivo qui sotto continuano a funzionare.</string>
+    <string name="dhizuku_mode_switch_limited">Condividi accesso proprietario profilo</string>
     <string name="dhizuku_uninstall">Disinstalla</string>
     <string name="dhizuku_allowed_apps_revoke">Revoca</string>
     <string name="dhizuku_suspend_filter_suspended">Sospeso</string>
